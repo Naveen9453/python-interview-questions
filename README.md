@@ -906,7 +906,7 @@ def greet() -> None:
 The `@decorator` syntax is **syntactic sugar**. The following two approaches are functionally identical:
 
 ```python
-#  Modern Syntactic Sugar
+# Modern Syntactic Sugar
 @my_decorator
 def func(): ...
 
