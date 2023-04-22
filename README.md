@@ -499,7 +499,7 @@ for item in raw_data:
 
 <br>
 
-## 8. What is the difference between _list_ and _tuple_?
+## 8. What is the difference between _list_ and _tuple_ ?
 
 **Lists** and **Tuples** are ordered sequences in Python, but they differ significantly in **mutability**, **performance**, and **storage behavior**.
 
