@@ -535,7 +535,7 @@ a, b, c, d = my_tuple
 
 <br>
 
-## 9. How do you create a _dictionary_ in _Python_?
+## 9. How do you create a _dictionary_ in _Python_ ?
 
 In **Python**, a **dictionary** is an **ordered** collection of `key:value` pairs that provides $O(1)$ average time complexity for lookups, insertions, and deletions. They are highly optimized hash tables and serve as one of the most fundamental data structures in the language.
 
