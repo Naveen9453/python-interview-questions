@@ -984,7 +984,7 @@ To ensure the module is professional and reusable, follow these **Best Practices
 
 ```python
 def main():
-     # Logic for manual testing or CLI usage
+    # Logic for manual testing or CLI usage
     print("Testing add function:", add(10, 20))
 
 if __name__ == "__main__":
