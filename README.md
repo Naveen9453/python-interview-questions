@@ -865,7 +865,7 @@ from typing import Callable, Any
 def my_decorator(func: Callable) -> Callable:
     @wraps(func)
     def wrapper(*args: Any, **kwargs: Any) -> Any:
-        # Logic executed before the function
+         # Logic executed before the function
         result = func(*args, **kwargs)
         # Logic executed after the function
         return result
