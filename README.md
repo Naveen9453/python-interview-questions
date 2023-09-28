@@ -808,7 +808,7 @@ def print_metadata(**kwargs):
 print_metadata(version="1.2.0", author="Dev", status="Production")
  # Output:
  # version: 1.2.0
-# author: Dev
+ # author: Dev
 # status: Production
 ```
 
