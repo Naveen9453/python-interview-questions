@@ -752,7 +752,7 @@ Lambdas frequently serve as a **custom key** for sorting complex data structures
 
 ```python
 data = [{'name': 'Alice', 'age': 30}, {'name': 'Bob', 'age': 25}]
-# Sort by age attribute
+ # Sort by age attribute
 sorted_data = sorted(data, key=lambda x: x['age'])
 ```
 
