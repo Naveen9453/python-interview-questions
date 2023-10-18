@@ -786,7 +786,7 @@ In **Python**, `*args` and `**kwargs` are special syntaxes used in function defi
 
 ```python
 def sum_all(*args):
-     # args is a tuple of all positional arguments passed
+    # args is a tuple of all positional arguments passed
     return sum(args)
 
 print(sum_all(1, 2, 3, 4, 5))  # Output: 15
