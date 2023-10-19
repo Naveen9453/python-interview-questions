@@ -789,7 +789,7 @@ def sum_all(*args):
     # args is a tuple of all positional arguments passed
     return sum(args)
 
-print(sum_all(1, 2, 3, 4, 5))  # Output: 15
+print(sum_all(1, 2, 3, 4, 5)) # Output: 15
 ```
 
 ### **\*\*kwargs**: Variable Keyword Arguments
