@@ -801,7 +801,7 @@ print(sum_all(1, 2, 3, 4, 5)) # Output: 15
 
 ```python
 def print_metadata(**kwargs):
-      # kwargs is a dictionary of named arguments
+    # kwargs is a dictionary of named arguments
     for key, value in kwargs.items():
         print(f"{key}: {value}")
 
