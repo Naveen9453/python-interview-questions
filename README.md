@@ -828,7 +828,7 @@ def complex_func(a, b, *args, mode="fast", **kwargs):
     print(a, b, args, mode, kwargs)
 
 complex_func(1, 2, 3, 4, mode="slow", debug=True)
-   # Output: 1 2 (3, 4) slow {'debug': True}
+# Output: 1 2 (3, 4) slow {'debug': True}
 ```
 
 This structure allows the interpreter to differentiate between values intended for specific parameters and those intended for the flexible `*args` or `**kwargs` containers. Note that in modern Python, a bare `*` can also be used in a signature to force all subsequent arguments to be keyword-only.
