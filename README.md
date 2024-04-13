@@ -947,7 +947,7 @@ def multiply(x: float, y: float) -> float:
 def divide(x: float, y: float) -> float:
     """Returns the result of $\frac{x}{y}$"""
     if y == 0:
-        raise ValueError("Cannot divide by zero.")
+     raise ValueError("Cannot divide by zero.")
     return x / y
 ```
 
