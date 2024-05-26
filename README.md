@@ -963,7 +963,7 @@ result = math_operations.add(4, 5)
 print(result)  # Output: 9.0
 
 result = math_operations.divide(10, 5)
-print(result)  # Output: 2.0
+print(result)  #  Output: 2.0
 ```
 
 Alternatively, use the `from` syntax to import specific members directly into the **local namespace**:
