@@ -399,7 +399,7 @@ print(id(x) == first_id) # Output: False
 - **Function Arguments**: Python utilizes **Pass-by-Assignment**. When a **mutable** object is passed to a function, any modifications made inside the function persist in the original object. When an **immutable** object is passed, the original variable remains unchanged because any "modification" inside the function scope creates a local reference to a new object.
   <br>
 
-## 7. How do you _handle exceptions_ in _Python_ ?
+## 7. How do you _handle exceptions_ in _Python_?
 
 **Exception handling** in Python is a structured mechanism used to manage runtime errors gracefully, ensuring program stability. It relies on a block-based syntax to catch, process, and recover from exceptions without terminating the execution flow unexpectedly.
 
