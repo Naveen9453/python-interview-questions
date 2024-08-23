@@ -323,7 +323,7 @@ The internal type for user-defined functions. Functions are **first-class citize
 
 ```python
 # Illustrating core built-in types
-integer_val = 10                        # int
+integer_val = 10                         # int
 string_val = "Python 2026"              # str
 list_val = [1, 2, 3]                    # list (mutable)
 tuple_val = (1, 2, 3)                   # tuple (immutable)
