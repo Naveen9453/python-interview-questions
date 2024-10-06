@@ -327,7 +327,7 @@ integer_val = 10                         # int
 string_val = "Python 2026"               # str
 list_val = [1, 2, 3]                     # list (mutable)
 tuple_val = (1, 2, 3)                    # tuple (immutable)
-dict_val = {"key": "value"}             # dict (mapping)
+dict_val = {"key": "value"}              # dict (mapping)
 
 # Using complex numbers and sets
 complex_num = 2 + 3j                    # complex
