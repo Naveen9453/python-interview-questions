@@ -330,7 +330,7 @@ tuple_val = (1, 2, 3)                    # tuple (immutable)
 dict_val = {"key": "value"}              # dict (mapping)
 
 # Using complex numbers and sets
-complex_num = 2 + 3j                    # complex
+complex_num = 2 + 3j                     # complex
 unique_elements = {1, 2, 2, 3}          # set: {1, 2, 3}
 
 # Binary and specialized types
