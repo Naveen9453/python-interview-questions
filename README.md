@@ -331,7 +331,7 @@ dict_val = {"key": "value"}              # dict (mapping)
 
 # Using complex numbers and sets
 complex_num = 2 + 3j                     # complex
-unique_elements = {1, 2, 2, 3}          # set: {1, 2, 3}
+unique_elements = {1, 2, 2, 3}           # set: {1, 2, 3}
 
 # Binary and specialized types
 raw_data = b"binary"                    # bytes
