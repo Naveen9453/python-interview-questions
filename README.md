@@ -335,7 +335,7 @@ unique_elements = {1, 2, 2, 3}           # set: {1, 2, 3}
 
 # Binary and specialized types
 raw_data = b"binary"                     # bytes
-mutable_buffer = bytearray(raw_data)    # bytearray
+mutable_buffer = bytearray(raw_data)     # bytearray
 ```
 
 <br>
