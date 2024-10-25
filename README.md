@@ -359,7 +359,7 @@ The distinction between **mutable** and **immutable** objects is a core principl
 The following example illustrates how Python handles memory and identity for both types:
 
 ```python
-# Immutable objects (str, tuple)
+ # Immutable objects (str, tuple)
 text = "Hello"
 my_tuple = (1, 2, 3)
 
