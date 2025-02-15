@@ -364,7 +364,7 @@ text = "Hello"
 my_tuple = (1, 2, 3)
 
 try:
-    text[0] = 'M'        # Raises TypeError: 'str' object does not support item assignment
+    text[0] = 'M'       # Raises TypeError: 'str' object does not support item assignment
     my_tuple[0] = 100   # Raises TypeError
 except TypeError as e:
     print(f"Error: {e}")
