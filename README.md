@@ -373,7 +373,7 @@ except TypeError as e:
 my_list = [1, 2, 3]
 original_id = id(my_list)
 
-my_list.append(4)       # Modified in-place
+my_list.append(4)      # Modified in-place
 print(id(my_list) == original_id)  # Output: True (Identity is preserved)
 
 # Reassignment of an immutable integer
