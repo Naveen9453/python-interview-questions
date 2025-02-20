@@ -379,7 +379,7 @@ print(id(my_list) == original_id)  # Output: True (Identity is preserved)
 # Reassignment of an immutable integer
 x = 10
 first_id = id(x)
-x += 1                  # Creates a new int object; x now points to a different id
+x += 1                 # Creates a new int object; x now points to a different id
 print(id(x) == first_id) # Output: False
 ```
 
