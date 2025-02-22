@@ -449,7 +449,7 @@ The `with` keyword implements the **Context Manager** protocol, utilizing `__ent
 ```python
 with open("log.txt", "a") as f:
     f.write("Log entry...")
- # File is closed automatically, even if write fails.
+  # File is closed automatically, even if write fails.
 ```
 
 ### Raising and Chaining
