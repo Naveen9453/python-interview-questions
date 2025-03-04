@@ -494,7 +494,7 @@ for item in raw_data:
     try:
         process(item)
     except DataEntryError:
-        continue # Skip corrupted record and move to next
+        continue  # Skip corrupted record and move to next
 ```
 
 <br>
