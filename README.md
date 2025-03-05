@@ -530,7 +530,7 @@ my_list[1] = "blackberry"
 my_tuple = (1, 2, 3, 4)
 # Unpacking a tuple
 a, b, c, d = my_tuple
-# my_tuple[0] = 5  # This would raise a TypeError
+# my_tuple[0] = 5   # This would raise a TypeError
 ```
 
 <br>
