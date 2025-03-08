@@ -563,7 +563,7 @@ There are several idiomatic ways to create a dictionary in Python:
 The most common and readable way to initialize a dictionary.
 
 ```python
-# Creating a dictionary using literals
+ # Creating a dictionary using literals
 student = {
     "name": "John Doe",
     "age": 21,
