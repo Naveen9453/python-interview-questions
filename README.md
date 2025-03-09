@@ -579,7 +579,7 @@ Useful when keys are valid identifiers or when converting existing sequences int
 #  Using keyword arguments
 user = dict(username="jdoe", status="active", id=452)
 
-#  Using a list of tuples (sequence of key-value pairs)
+# Using a list of tuples (sequence of key-value pairs)
 data = dict([("id", 1), ("type", "admin")])
 ```
 
