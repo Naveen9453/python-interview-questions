@@ -590,7 +590,7 @@ A concise way to transform one iterable into a dictionary, providing high perfor
 ```python
 # Squaring numbers using comprehension
 squares = {x: x**2 for x in range(1, 6)}
-#  Result: {1: 1, 2: 4, 3: 9, 4: 16, 5: 25}
+# Result: {1: 1, 2: 4, 3: 9, 4: 16, 5: 25}
 ```
 
 #### Using `zip()`
