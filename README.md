@@ -611,7 +611,7 @@ Used to initialize a dictionary with a specific set of keys and a shared default
 
 ```python
 keys = ["task1", "task2", "task3"]
- #  Initializes all keys with the value "Pending"
+#  Initializes all keys with the value "Pending"
 todo_list = dict.fromkeys(keys, "Pending")
 ```
 
