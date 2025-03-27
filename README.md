@@ -694,7 +694,7 @@ def outer_function(x: int):
 
     return inner_function
 
-#  Usage
+# Usage
 closure = outer_function(5)
 result = closure(3) #  Result: 18.0
 ```
