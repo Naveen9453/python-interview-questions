@@ -710,7 +710,7 @@ result = closure(3) # Result: 18.0
 Functions should ideally be **pure**—returning values based solely on inputs without modifying global state. Using the `nonlocal` or `global` keywords allows modification of outer scopes but increases complexity and reduces predictability. Encapsulating logic within functions ensures that data $x$ processed by $f(x)$ remains isolated, enhancing maintainability.
 <br>
 
-## 12. What is a _lambda function_, and where would you use it ?
+## 12. What is a _lambda function_, and where would you use it?
 
 A **lambda function** is a small, **anonymous function** defined using the `lambda` keyword. Unlike standard functions defined with `def`, lambdas are typically used for short-lived operations where a formal name is unnecessary for the logic being performed.
 
