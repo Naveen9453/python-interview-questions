@@ -601,7 +601,7 @@ Ideal for merging two distinct lists or tuples into a dictionary mapping.
 keys = ["CPU", "GPU", "RAM"]
 values = ["Intel i7", "NVIDIA RTX", "32GB"]
 
-# Pairing keys and values into a dictionary
+#  Pairing keys and values into a dictionary
 specs = dict(zip(keys, values))
 ```
 
