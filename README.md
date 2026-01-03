@@ -617,7 +617,7 @@ todo_list = dict.fromkeys(keys, "Pending")
 
 <br>
 
-## 10. What is the difference between _==_ and _is operator_ in _Python_?
+## 10. What is the difference between _==_ and _is operator_ in _Python_ ?
 
 ### Difference between == and is in Python
 
