@@ -636,7 +636,7 @@ In Python, every object has a unique identifier assigned by the interpreter. The
 #### Code Example
 
 ```python
-#  Initialize two lists with identical values
+# Initialize two lists with identical values
 list_a = [1, 2, 3]
 list_b = [1, 2, 3]
 list_c = list_a
