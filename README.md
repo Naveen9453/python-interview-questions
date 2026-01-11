@@ -652,7 +652,7 @@ print(list_a is list_c)   # True:  Both point to the same memory address
 - **`is`**: Use exclusively when comparing against **singletons**, most commonly for **`None`** checks (e.g., `if val is None:`), to ensure identity-level precision. Avoid using `is` for comparing literals like integers or strings, as this relies on implementation-specific behavior such as **interning**.
   <br>
 
-## 11. How does a _Python function_ work?
+## 11. How does a _Python function_ work ?
 
 **Python functions** are **first-class objects** that encapsulate logic, enable reusability, and manage state through scoping. In Python, a function is an instance of the `function` class, allowing it to be passed as an argument, returned from other functions, and assigned to variables.
 
