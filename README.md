@@ -665,7 +665,7 @@ print(list_a is list_c)   # True:  Both point to the same memory address
 
 ### Execution Process
 
-When a function is invoked, the Python interpreter performs the following steps:
+When a function is invoked, the Python interpreter performs the following steps :
 
 1. **Frame Creation**: A **Frame Object** is pushed onto the **Call Stack**. This frame encapsulates the execution environment, including the local symbol table and the evaluation stack.
 2. **Parameter Binding**: Arguments are assigned to parameters using **pass-by-object-reference** (also known as pass-by-assignment). If a mutable object (e.g., a `list`) is passed, modifications inside the function affect the original object.
