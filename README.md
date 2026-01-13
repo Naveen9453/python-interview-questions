@@ -685,7 +685,7 @@ Python uses the **LEGB Rule** to resolve names during execution:
 
 ```python
 def outer_function(x: int):
-     # Enclosing scope
+    # Enclosing scope
     y = 10
 
     def inner_function(z: int) -> float:
