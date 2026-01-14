@@ -689,7 +689,7 @@ def outer_function(x: int):
     y = 10
 
     def inner_function(z: int) -> float:
-         # Local scope accessing Enclosing (x, y) and Global
+        # Local scope accessing Enclosing (x, y) and Global
         return (x + y + z) * 1.0
 
     return inner_function
