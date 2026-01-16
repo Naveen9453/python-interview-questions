@@ -696,7 +696,7 @@ def outer_function(x: int):
 
 #  Usage
 closure = outer_function(5)
-result = closure(3) # Result: 18.0
+result = closure(3) #  Result: 18.0
 ```
 
 ### Advanced Function Mechanics
