@@ -740,7 +740,7 @@ Functions like `map()` and `filter()` often take a lambda as an argument to defi
 
 ```python
 numbers = [1, 2, 3, 4]
-# Squaring elements in a list
+ # Squaring elements in a list
 squared = list(map(lambda x: x**2, numbers))  # [1, 4, 9, 16]
 ```
 
