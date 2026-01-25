@@ -834,7 +834,7 @@ complex_func(1, 2, 3, 4, mode="slow", debug=True)
 This structure allows the interpreter to differentiate between values intended for specific parameters and those intended for the flexible `*args` or `**kwargs` containers. Note that in modern Python, a bare `*` can also be used in a signature to force all subsequent arguments to be keyword-only.
 <br>
 
-## 14. What are _decorators_ in _Python_?
+## 14. What are _decorators_ in _Python_ ?
 
 In Python, a **decorator** is a design pattern and a language feature that allows you to dynamically modify or extend the behavior of functions or classes without permanently changing their source code. They are a form of **metaprogramming** where one function (the wrapper) modifies the behavior of another.
 
