@@ -867,7 +867,7 @@ def my_decorator(func: Callable) -> Callable:
     def wrapper(*args: Any, **kwargs: Any) -> Any:
      # Logic executed before the function
         result = func(*args, **kwargs)
-         # Logic executed after the function
+        # Logic executed after the function
         return result
     return wrapper
 
