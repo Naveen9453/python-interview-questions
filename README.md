@@ -806,7 +806,7 @@ def print_metadata(**kwargs):
         print(f"{key}: {value}")
 
 print_metadata(version="1.2.0", author="Dev", status="Production")
-#  Output:
+# Output:
 #  version: 1.2.0
 #  author: Dev
 #  status: Production
