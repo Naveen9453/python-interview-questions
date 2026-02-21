@@ -643,7 +643,7 @@ list_c = list_a
 
 print(list_a == list_b)   # True: The values are the same
 print(list_a is list_b)   # False: They are different objects in memory
-print(list_a is list_c)  # True: Both point to the same memory address
+print(list_a is list_c)   # True: Both point to the same memory address
 ```
 
 #### Best Practices for Usage
