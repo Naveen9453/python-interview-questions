@@ -576,7 +576,7 @@ student = {
 Useful when keys are valid identifiers or when converting existing sequences into a dictionary mapping.
 
 ```python
-# Using keyword arguments
+#  Using keyword arguments
 user = dict(username="jdoe", status="active", id=452)
 
 # Using a list of tuples (sequence of key-value pairs)
