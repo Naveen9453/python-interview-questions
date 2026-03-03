@@ -13,7 +13,7 @@
 
 ## 1. What are the _key features_ of _Python_?
 
-**Python** is a high-level, general-purpose, multi-paradigm programming language known for its simplicity, **readable syntax**, and a massive ecosystem. Created by **Guido van Rossum**, It is widely used in AI, web development, and automation.
+**Python** is a high-level, general-purpose, multi-paradigm programming language known for its simplicity, **readable syntax**, and a massive ecosystem. Created by **Guido van Rossum**, It is widely used in AI, web development,data analysis, machine learning,Data science and automation.
 
 ### Key Features of Python
 
