@@ -15,7 +15,7 @@
 
 **Python** is a high-level, general-purpose, multi-paradigm programming language known for its simplicity, **readable syntax**, and a massive ecosystem. Created by **Guido van Rossum**, It is widely used in AI, web development,data analysis, machine learning,Data science and automation.
 
-### Key Features of Python
+#### Key Features of Python
 
 #### 1. Interpreted and Interactive
 
