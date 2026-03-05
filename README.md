@@ -66,7 +66,7 @@ Everything in Python is an **object**. It supports **Object-Oriented Programming
 Python can be extended with modules written in **C, C++, or Rust** for performance-critical tasks. It acts as a "glue language," easily integrating with existing legacy codebases and low-level APIs.
 <br>
 
-## 2. How is _Python_ executed?
+#### 2. How is _Python_ executed?
 
 **Python** source code is not directly executed by the CPU. Instead, it undergoes a multi-stage process involving both **compilation** and **interpretation**.
 
