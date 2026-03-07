@@ -360,7 +360,7 @@ The distinction between **mutable** and **immutable** objects is a core principl
 
 ### Common Examples
 
-- **Mutable**: `list`, `set`, `dict`, `bytearray`, and most user-defined classes (unless explicitly made immutable).
+- **Mutable**: `list`, `set`, `dict`, `bytearray`, and most user-defined classes (unless explicitly made immutable) .
 - **Immutable**: `int`, `float`, `complex`, `str`, `tuple`, `frozenset`, `bytes`, and `bool`.
 
 ### Code Example: Immutability vs. Mutability
