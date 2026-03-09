@@ -981,7 +981,7 @@ Alternatively, use the `from` syntax to import specific members directly into th
 from math_operations import add, subtract
 
 result = add(3, 2)
-print(result)  # Output: 5.0
+print(result)   # Output: 5.0
 ```
 
 ### Best Practices
