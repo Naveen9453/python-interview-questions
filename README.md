@@ -809,7 +809,7 @@ print_metadata(version="1.2.0", author="Dev", status="Production")
 #  Output:
 #  version: 1.2.0
 #  author: Dev
-# status: Production
+#  status: Production
 ```
 
 ### Argument Order and Syntax Rules
