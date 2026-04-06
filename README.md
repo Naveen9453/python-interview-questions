@@ -917,7 +917,7 @@ func = my_decorator(func)
 Without `@wraps(func)`, the decorated function would lose its identity, appearing to debugging tools and IDEs as the internal `wrapper` function. In professional 2026 development, preserving this **introspection** capability is essential for maintainability, documentation generators, and robust type-checking via tools like MyPy or Pyright.
 <br>
 
-## 15. How can you create a _module_ in _Python_?
+## 15. How can you create a _module_ in _Python_ ?
 
 You can **create** a Python module through the following standard methods:
 
